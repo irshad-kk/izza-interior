@@ -68,7 +68,7 @@ export const SERVICES: Service[] = [
     number: "01",
     title: "Residential Interiors",
     description: "Beautifully planned interiors for homes that feel personal, comfortable, and timeless.",
-    image: "/images/projects/living_lounge_cane_shelf.jpg",
+    image: "/images/service_residential.jpg",
     features: [
       "Custom living & lounge spatial planning",
       "Bespoke joinery & architectural shelving",
@@ -80,7 +80,7 @@ export const SERVICES: Service[] = [
     number: "02",
     title: "Villa & Apartment Interiors",
     description: "Tailored interior solutions that make the most of every space, from compact apartments to spacious villas.",
-    image: "/images/projects/foyer_slatted_timber_partition.jpg",
+    image: "/images/service_villa.jpg",
     features: [
       "Double-height volume optimization",
       "Seamless indoor-outdoor courtyard transitions",
@@ -92,7 +92,7 @@ export const SERVICES: Service[] = [
     number: "03",
     title: "Kitchen & Dining Design",
     description: "Functional kitchens, entertaining islands, and thoughtfully designed dining environments with premium finishes.",
-    image: "/images/projects/dining_island_stone_feature.jpg",
+    image: "/images/service_kitchen.jpg",
     features: [
       "Monolithic dining islands & breakfast bars",
       "Concealed appliance & pantry systems",
