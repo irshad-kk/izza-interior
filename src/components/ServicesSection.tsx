@@ -29,14 +29,14 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ onSelectServic
           {SERVICES.map((service) => (
             <div
               key={service.number}
-              className="group bg-[#FAF8F5] border border-[#161514]/10 overflow-hidden flex flex-col justify-between hover:shadow-[0_16px_40px_rgba(22,21,20,0.06)] hover:border-[#161514]/25 transition-all duration-500"
+              className="group bg-[#FAF8F5] border border-[#161514]/10 rounded-[13px] overflow-hidden flex flex-col justify-between hover:shadow-[0_16px_40px_rgba(22,21,20,0.06)] hover:border-[#161514]/25 transition-all duration-500"
             >
               {/* Image Container with subtle zoom */}
-              <div className="relative aspect-[16/10] overflow-hidden bg-[#EFEBE5]">
+              <div className="relative aspect-[16/10] overflow-hidden rounded-[13px] bg-[#EFEBE5]">
                 <img
                   src={service.image}
                   alt={`${service.title} - Izza Interior`}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                  className="w-full h-full object-cover rounded-[13px] group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"
                 />
                 <div className="absolute top-4 left-4 bg-[#FAF8F5]/90 backdrop-blur-md px-3 py-1 border border-[#161514]/10 text-xs font-mono tracking-widest text-[#161514]">

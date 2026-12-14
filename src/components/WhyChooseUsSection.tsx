@@ -54,11 +54,11 @@ export const WhyChooseUsSection: React.FC = () => {
 
           {/* Right Column: Supporting Tactile Craftsmanship Imagery */}
           <div className="lg:col-span-6 order-1 lg:order-2">
-            <div className="relative overflow-hidden bg-[#EFEBE5] shadow-[0_20px_50px_rgba(22,21,20,0.06)] border border-[#161514]/10">
+            <div className="relative overflow-hidden rounded-[13px] bg-[#EFEBE5] shadow-[0_20px_50px_rgba(22,21,20,0.06)] border border-[#161514]/10">
               <img
                 src="/images/projects/foyer_slatted_timber_partition.jpg"
                 alt="Bespoke solid teak slatted louvers, architectural downlighting, and curated foyer greenery by Izza Interior"
-                className="w-full h-[480px] sm:h-[580px] object-cover hover:scale-105 transition-transform duration-1000 ease-out"
+                className="w-full h-[480px] sm:h-[580px] object-cover rounded-[13px] hover:scale-105 transition-transform duration-1000 ease-out"
                 loading="lazy"
               />
 

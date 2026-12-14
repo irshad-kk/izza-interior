@@ -31,11 +31,11 @@ export const AboutSection: React.FC = () => {
           
           {/* Left Column: Large Editorial Architectural Photograph */}
           <div className="lg:col-span-6 relative">
-            <div className="relative overflow-hidden bg-[#EFEBE5] shadow-[0_20px_50px_rgba(22,21,20,0.06)] border border-[#161514]/10">
+            <div className="relative overflow-hidden rounded-[13px] bg-[#EFEBE5] shadow-[0_20px_50px_rgba(22,21,20,0.06)] border border-[#161514]/10">
               <img
-                src="/images/projects/dining_island_stone_feature.jpg"
-                alt="Izza Interior Realized Dining Space with Natural Stone Feature Wall in Kasaragod, Kerala"
-                className="w-full h-[520px] sm:h-[620px] object-cover hover:scale-105 transition-transform duration-1000 ease-out"
+                src="/images/about_studio.jpg"
+                alt="Izza Interior Architecture & Design Studio in Kasaragod, Kerala"
+                className="w-full h-[520px] sm:h-[620px] object-cover object-center rounded-[13px] hover:scale-105 transition-transform duration-1000 ease-out"
                 loading="lazy"
               />
               {/* Subtle architectural badge */}
@@ -141,11 +141,11 @@ export const AboutSection: React.FC = () => {
                   
                   {/* Portrait Column */}
                   <div className="sm:col-span-5 relative">
-                    <div className="relative overflow-hidden aspect-[3/4] bg-[#EAE4D9] border border-[#161514]/10 shadow-[0_8px_24px_rgba(22,21,20,0.06)]">
+                    <div className="relative overflow-hidden rounded-[13px] aspect-[3/4] bg-[#EAE4D9] border border-[#161514]/10 shadow-[0_8px_24px_rgba(22,21,20,0.06)]">
                       <img
                         src={founder.image}
                         alt={`${founder.name} — ${founder.role} at Izza Interior`}
-                        className="w-full h-full object-cover object-top filter brightness-[0.98] contrast-[1.03] group-hover:scale-105 transition-transform duration-700 ease-out"
+                        className="w-full h-full object-cover object-top rounded-[13px] filter brightness-[0.98] contrast-[1.03] group-hover:scale-105 transition-transform duration-700 ease-out"
                         loading="lazy"
                       />
                       {/* Subtle Vignette Gradient */}

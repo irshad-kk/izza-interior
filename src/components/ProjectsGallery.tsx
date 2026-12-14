@@ -77,11 +77,11 @@ export const ProjectsGallery: React.FC<ProjectsGalleryProps> = ({ onSelectProjec
                 onClick={() => setSelectedProject(project)}
               >
                 {/* Image Container with portrait framing */}
-                <div className="relative overflow-hidden bg-[#EFEBE5] border border-[#161514]/10 h-[440px] sm:h-[500px] lg:h-[540px]">
+                <div className="relative overflow-hidden rounded-[13px] bg-[#EFEBE5] border border-[#161514]/10 h-[440px] sm:h-[500px] lg:h-[540px]">
                   <img
                     src={project.image}
                     alt={`${project.title} - Izza Interior completed project`}
-                    className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
+                    className="w-full h-full object-cover object-center rounded-[13px] group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="lazy"
                   />
                   

@@ -35,7 +35,7 @@ export const ProjectLightboxModal: React.FC<ProjectLightboxModalProps> = ({
       <div className="absolute inset-0" onClick={onClose} />
 
       {/* Modal Card */}
-      <div className="relative z-10 w-full max-w-5xl bg-[#FAF8F5] border border-[#161514]/15 shadow-[0_25px_60px_rgba(0,0,0,0.3)] overflow-hidden max-h-[92vh] flex flex-col lg:flex-row">
+      <div className="relative z-10 w-full max-w-5xl bg-[#FAF8F5] border border-[#161514]/15 rounded-[13px] shadow-[0_25px_60px_rgba(0,0,0,0.3)] overflow-hidden max-h-[92vh] flex flex-col lg:flex-row">
         {/* Close Button */}
         <button
           onClick={onClose}
@@ -50,7 +50,7 @@ export const ProjectLightboxModal: React.FC<ProjectLightboxModalProps> = ({
           <img
             src={project.image}
             alt={project.title}
-            className="w-full h-full max-h-[72vh] object-contain"
+            className="max-w-full max-h-[72vh] w-auto h-auto object-contain rounded-[13px]"
           />
           <div className="absolute bottom-4 left-4 bg-[#161514]/90 text-[#FAF8F5] text-[10px] tracking-widest px-3 py-1 uppercase backdrop-blur-sm border border-white/10">
             {project.category}
